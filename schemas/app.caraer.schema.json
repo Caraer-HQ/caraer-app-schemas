@@ -373,6 +373,8 @@
             "MULTI_SELECT",
             "RECORD_SINGLE_SELECT",
             "RECORD_MULTI_SELECT",
+            "FORM_SINGLE_SELECT",
+            "FORM_MULTI_SELECT",
             "OBJECT_SINGLE_SELECT",
             "OBJECT_MULTI_SELECT",
             "PROPERTY_SINGLE_SELECT",
@@ -388,7 +390,7 @@
             "INFO",
             "REPEATABLE"
           ],
-          "description": "SINGLE_SELECT / MULTI_SELECT may use static options or a SERVERLESS optionsSource (see google_calendars). OBJECT_* and PROPERTY_* pick from the company schema. MAPPING maps properties between objects."
+          "description": "SINGLE_SELECT / MULTI_SELECT may use static options or a SERVERLESS optionsSource (see google_calendars). OBJECT_* and PROPERTY_* pick from the company schema. FORM_SINGLE_SELECT stores one form UUID and FORM_MULTI_SELECT stores a list of form UUIDs from the current workspace. MAPPING maps properties between objects."
         },
         "required": { "type": "boolean" },
         "helpText": { "type": "string" },
