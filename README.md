@@ -48,3 +48,8 @@ A display field can show static Markdown or load it from an app function:
 ```
 
 `text` alone is static. A `contentSource` function returns a JSON string or `{ "markdown": "**Ready**" }`. It is invoked automatically in the current installation and authenticated viewer context, and must be read-only. An optional refresh interval is 10–3600 seconds. Markdown fields do not store values and cannot be required or control visibility.
+
+For new app modules, place the optional [module settings](schemas/module.schema.json) file at
+`src/app/modules/preview/<name>/module.json` or `src/app/modules/dashboard/<name>/module.json`.
+The CLI also reads existing `src/app/modules/app/<name>/` and flat `src/app/modules/<name>/` folders.
+The adjacent `module.tsx` contains the app entry. Existing Astro entries keep their catalog fields.
