@@ -499,7 +499,7 @@
             "TRAIT_BAR",
             "RECORD_TRAIT"
           ],
-          "description": "RECORD_PREVIEW and RECORD_OVERVIEW are action dialogs (webhook + optional settingsSchema). RECORD_DETAIL, TOOL_BAR, and TRAIT_BAR are iframe surfaces (iframeUrl)."
+          "description": "RECORD_PREVIEW, RECORD_TRAIT and RECORD_OVERVIEW are actions. V2 RECORD_DETAIL, TOOL_BAR and TRAIT_BAR support an iframeUrl or an installed dashboard module."
         },
         "uuid": {
           "type": "string",
@@ -530,6 +530,9 @@
         "icon": {
           "type": "string"
         },
+        "module": {"type":"string", "pattern":"^[a-z][a-z0-9_-]*$", "description":"Dashboard module name within the same app."},
+        "moduleObject": {"type":"string", "minLength":1},
+        "moduleProperty": {"type":"string", "minLength":1},
         "iframeUrl": {
           "type": "string",
           "description": "Iframe URL. Supports {recordUuid}, {object}, {viewId}, {trait}, {companyUuid}."
